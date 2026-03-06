@@ -5,3 +5,56 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+@font-face {
+    font-family: "Norse";
+    src: url("assets/fonts/skranji-regular-webfont.woff2") format("woff2"),
+        url("assets/fonts/skranji-regular-webfont.woff") format("woff");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+.sidebar {
+    background-image: url("assets/images/background.avif");
+    height: 100vh;
+    width: 500px;
+    position: relative;
+}
+
+.logo-container {
+    height: 150px;
+    width: auto;
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 15px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position:relative;
+    top: 150px;
+}
+
+.logo {
+    height: 100%;
+}
+
+.logo-text {
+    font-family: "Norse";
+    color: white;
+    font-size: 90px;
+}
+
+.image-credit {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(255, 255, 255);
+    position: absolute;
+    bottom: 10px;
+    text-align: center;
+    width: 100%;
+}
+
+.image-credit > a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight:bold;
+}
