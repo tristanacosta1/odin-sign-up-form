@@ -66,7 +66,7 @@ main {
     display: flex;
     flex-direction: column;
     justify-content:center;
-    
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     background-color: #f9fafc;
 }
 
@@ -75,12 +75,11 @@ main {
 }
 
 .main-top {
-    font-family: 'Courier New', Courier, monospace;
     font-weight: bold;
 }
 
 .main-top p{
-        font-size: 20px;
+    font-size: 20px;
 }
 
 .main-text1 {
@@ -88,10 +87,41 @@ main {
 }
 
 form {
-    margin: 30px 0 20px 0;
+    margin: 60px 0 30px 0;
     background-color: white;
     width: 100%;
-    padding: 30px 180px 30px 60px;
-    box-shadow: 10px 5px 7px;
+    padding: 20px 180px 30px 60px;
+    box-shadow: 0px 3px 7px lightgrey;
 }
 
+.submit-button {
+    background-color: #2f3b4b;
+    padding: 12px 50px;
+    border-radius: 7px;
+    border: none;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    transition: ease 0.3s;
+    box-shadow: 3px 3px 5px lightgrey;
+    font-size: 13px;
+}
+
+.submit-button:hover {
+    background-color: #394758;
+}
+
+.submit-button:active {
+    background-color: #43546b;
+}
+
+.account {
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+.account a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #2f3b4b;
+}
