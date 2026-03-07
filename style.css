@@ -97,22 +97,50 @@ form {
 
 .input-wrapper {
     display: flex;
-    justify-content: space-between;
+    justify-content:space-between;
     flex-wrap: wrap;
     align-items: center;
     min-height: 50px;
     flex-direction: row;
     gap: 20px;
+    width: 85%;
 }
 
 .form-row {
     display: flex;
     flex-direction: column;
     min-width: 300px;
+    align-items: space-around;
+}
+
+.form-row > label {
+    color: rgb(75, 75, 75);
+    font-size: 10px;
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+
+.form-row > input {
+    line-height: 1.5;
+    border: 1px solid rgb(230, 230, 230);
+    border-radius: 4px;
+    padding: 2px 4px;
+    transition: ease 0.3s;
+}
+
+.form-row > input:focus {
+    outline: none;
+    border: 1px solid rgb(62, 143, 236);
+    box-shadow: 2px 2px 5px lightgrey;
+}
+
+.form-row > input:invalid {
+    border: 1px solid rgb(241, 88, 88);
 }
 
 form h2 {
-    font-weight:100;
+    font-weight:400;
+    margin-bottom: 20px;
 }
 
 .submit-button {
@@ -139,6 +167,7 @@ form h2 {
 .account {
     font-size: 13px;
     margin-top: 20px;
+    color: rgb(46, 46, 46);
 }
 
 .account a {
